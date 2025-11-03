@@ -1,0 +1,43 @@
+# Anchor
+.anchor
+target/
+**/*.rs.bk
+test-ledger/
+
+# Node
+node_modules/
+dist/
+*.log
+yarn-error.log
+
+# IDL
+*.so
+
+# Build artifacts
+**/*.o
+**/*.so
+**/*.a
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Solana
+.config/
+*.key
+*.keypair
+
+# Test artifacts
+.nyc_output/
+coverage/

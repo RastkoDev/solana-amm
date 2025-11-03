@@ -1,0 +1,20 @@
+[
+  {
+    "symbol": "TKA",
+    "name": "Token A",
+    "mint": "6P52g8wRcYG3duKPgzftzkEDx2Hg54tHDRAg95wxWQsJ",
+    "decimals": 9
+  },
+  {
+    "symbol": "TKB",
+    "name": "Token B",
+    "mint": "91L4PFXVXvDG1N3AgDjxuckUL3xGn5RCyyP8snX1631z",
+    "decimals": 9
+  },
+  {
+    "symbol": "TKC",
+    "name": "Token C",
+    "mint": "HrrnL8NdizMiRKEL5CpHikiwu3kAK5d1P5kzsqTYdCWD",
+    "decimals": 9
+  }
+]
